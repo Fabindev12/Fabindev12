@@ -1,16 +1,17 @@
-## Hi there 👋
+<img align="right" width="24%" src="https://raw.githubusercontent.com/Fabindev12/sitemassa/main/mini-dev/micro.svg" alt="Computador roxo sorrindo, mascote do Mini Dev">
 
-<!--
-**Fabindev12/Fabindev12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# E aí, eu sou o Fabin!
 
-Here are some ideas to get you started:
+**Mini Dev · Crio e vendo sites.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de pegar uma ideia e dar forma a ela no navegador. A parte que mais curto é escolher as cores, organizar o conteúdo e criar detalhes que deixem o site com a cara de quem vai usá-lo.
+
+### Quer um site?
+
+O que você quer que as pessoas façam ao entrar na sua página? Conhecer seu trabalho, ver seus produtos ou pedir um orçamento? Essa é a primeira pergunta que faço para pensar no seu site.
+
+[Conheça meu trabalho](https://fabindev12.github.io/sitemassa/mini-dev/)
+
+### Além dos sites
+
+Também crio [jogos de navegador](https://fabindev12.github.io/sitemassa/nova-rush/) e ferramentas como o [DevRadar](https://github.com/Fabindev12/devradar), um painel para comparar perfis do GitHub.
