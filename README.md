@@ -14,4 +14,4 @@ O que você quer que as pessoas façam ao entrar na sua página? Conhecer seu tr
 
 ### Além dos sites
 
-Também crio [jogos de navegador](https://fabindev12.github.io/sitemassa/nova-rush/) e ferramentas como o [DevRadar](https://github.com/Fabindev12/devradar), um painel para comparar perfis do GitHub.
+Também crio [jogos de navegador](https://fabindev12.github.io/sitemassa/nova-rush/).
